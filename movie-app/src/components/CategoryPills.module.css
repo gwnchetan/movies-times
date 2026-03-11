@@ -1,0 +1,44 @@
+.wrapper {
+  width: 100%;
+  padding: 0 1.25rem;
+  margin-top: 1rem;
+}
+
+.track {
+  display: flex;
+  gap: 0.65rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.35rem;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.pill {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  padding: 0.48rem 0.95rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.active {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 0 0.9rem;
+  }
+}
